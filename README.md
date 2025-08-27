@@ -3,7 +3,7 @@ This project demonstrates a **serverless data lake and analytics pipeline** on A
 The pipeline ingests raw data, processes it using ETL, stores it in a structured data warehouse, and enables interactive querying and visualization.
 
 ## 🏗️ Architecture
-![Architecture](./Screenshot%202025-08-27%20113353.png)
+![Architecture]([./Screenshot%202025-08-27%20113353.png](https://github.com/ashish-ravale/spotify_data_pipeline/blob/main/project_architecture.png))
 
 ### Workflow:
 1. **S3 Staging**  
